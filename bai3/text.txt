@@ -1,0 +1,17 @@
+So sánh @PathVariable và @RequestParam
+Tiêu chí		@PathVariable			@RequestParam
+Vị trí trên URL		Nằm trong path URL		Nằm sau dấu ?
+Mục đích		Xác định tài nguyên cụ thể	Lọc, tìm kiếm, phân trang
+Bắt buộc hay không	Thường bắt buộc			Có thể optional
+RESTful			Dùng cho resource ID		Dùng cho filter/query
+Ví dụ			/movies/M001			/movies?genre=Sci-Fi
+
+TÌnh huống dung pathVariable là tình huống A vì lấy cụ thể id
+tình huông request param dung B vì genre = scifi là lọc
+
+không thể vì sẽ sai ý nghĩa RestFul
+
+Chuẩn Restful
+GET /api/v1/movies/M001
+Lọc dữ liệu
+GET /api/v1/movies?genre=Sci-Fi
